@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Ping LCG';
+  src: url('/fonts/PingLCG-Regular.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+body {
+    font-family: 'Ping LCG', sans-serif;
+    box-sizing: border-box;
+}
+
+.ant-select,
+.ant-select-selector {
+  font-family: 'Ping LCG', sans-serif;
+}
+
+.ant-input,
+.ant-input-affix-wrapper{
+  font-family: 'Ping LCG', sans-serif;
+}
+
+.ant-typography {
+  font-family: 'Ping LCG', sans-serif;
+}
